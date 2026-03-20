@@ -35,7 +35,13 @@ const Hero = () => {
 
   return (
     <section className="hero" id="accueil">
-      <div className="hero-bg" id="heroBg"></div>
+      <div className="hero-bg" id="heroBg" style={{
+        backgroundImage: 'url(/images/hero-nosybe.jpg)',
+        backgroundSize: 'cover',
+        backgroundPosition: 'center',
+        backgroundRepeat: 'no-repeat',
+        backgroundAttachment: 'fixed'
+      }}></div>
       <div className="hero-overlay"></div>
       <div className="hero-grid"></div>
       <div className="hero-left-line"></div>
